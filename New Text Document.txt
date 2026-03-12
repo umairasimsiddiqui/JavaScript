@@ -1,0 +1,15 @@
+ES6+ features (arrow functions, destructuring, spread/rest, modules)
+
+Promises, async/await, fetch API / AJAX
+
+Classes & OOP in JS
+
+Error handling (try/catch)
+
+JSON / data manipulation
+
+Event bubbling / capturing
+
+Higher order functions (map, filter, reduce)
+
+Closures & scope
